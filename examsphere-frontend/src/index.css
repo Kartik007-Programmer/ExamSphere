@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b1120;          /* page background (deep slate-blue) */
+  --color-surface: #111827;     /* sidebar, header */
+  --color-card: #162033;        /* exam cards */
+  --color-border: #243049;
+  --color-primary: #3b82f6;     /* neon blue */
+  --color-accent: #a855f7;      /* neon purple */
+  --color-success: #22c55e;     /* green */
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+  --color-muted: #94a3b8;
+}
+
+body {
+  @apply bg-bg text-slate-100 antialiased;
+  font-family: Inter, system-ui, sans-serif;
+}

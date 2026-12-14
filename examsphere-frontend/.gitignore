@@ -1,0 +1,77 @@
+# Logs
+logs
+*.log
+node_modules
+dist
+dist-ssr
+
+# Editor directories and files
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# =========================
+# Vite & Production Builds
+# =========================
+dist/
+dist-ssr/
+build/
+.vite/
+*.local
+
+# =========================
+# Linter & Build Caches
+# =========================
+.eslintcache
+.stylelintcache
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Testing & Coverage
+# =========================
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# =========================
+# Logs & Temp Files
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.cache/
+.temp/
+.tmp/
+
+# =========================
+# Editor / OS Files
+# =========================
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
